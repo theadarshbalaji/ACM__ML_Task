@@ -2,9 +2,9 @@
 
 <img src="assets/banner.svg" alt="Random Forest from scratch" width="100%"/>
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-3776ab?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-from%20scratch-013243?style=flat-square&logo=numpy&logoColor=white)
-![Notebook](https://img.shields.io/badge/Jupyter-Colab-f37626?style=flat-square&logo=jupyter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.8%2B-15803d?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-from%20scratch-0e3b4a?style=flat-square&logo=numpy&logoColor=white)
+![Notebook](https://img.shields.io/badge/Jupyter-Colab-e11d48?style=flat-square&logo=jupyter&logoColor=white)
 
 </div>
 
