@@ -1,12 +1,8 @@
-<div align="center">
+# Random Forest from Scratch
 
-<img src="assets/banner.svg" alt="Random Forest from scratch" width="100%"/>
+**Decision trees and a random forest written from first principles in NumPy, with no scikit-learn models, tuned on the Titanic dataset to 83% validation accuracy.**
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-15803d?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-from%20scratch-0e3b4a?style=flat-square&logo=numpy&logoColor=white)
-![Notebook](https://img.shields.io/badge/Jupyter-Colab-e11d48?style=flat-square&logo=jupyter&logoColor=white)
-
-</div>
+`Python` `NumPy` `Jupyter`
 
 A **Decision Tree and Random Forest classifier written from scratch in NumPy** (no scikit-learn models), applied to the Kaggle Titanic survival dataset. Built for the ACM student chapter's ML recruitment task.
 
