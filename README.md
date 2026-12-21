@@ -1,10 +1,10 @@
 # Random Forest from Scratch
 
-**Decision trees and a random forest written from first principles in NumPy, with no scikit-learn models, tuned on the Titanic dataset to 83% validation accuracy.**
+**Decision trees and a random forest written by hand in NumPy, with no scikit-learn models, tuned on the Titanic dataset to 83% validation accuracy.**
 
 `Python` `NumPy` `Jupyter`
 
-A **Decision Tree and Random Forest classifier written from scratch in NumPy** (no scikit-learn models), applied to the Kaggle Titanic survival dataset. Built for the ACM student chapter's ML recruitment task.
+A decision tree and random forest classifier written from scratch in NumPy (no scikit-learn models) and applied to the Kaggle Titanic survival dataset. Built for the ACM student chapter's ML recruitment task.
 
 ## What's inside
 
